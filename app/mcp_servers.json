@@ -1,13 +1,13 @@
 {
   "mcpServers": {
     "glossary": {
-      "command": "uv",
-      "args": [
-        "run",
-        "python",
-        "-m",
-        "app.mcp_server"
-      ]
+      "type": "http",
+      "url": "http://127.0.0.1:8000/mcp"
+    },
+    "fetch": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": ["mcp-server-fetch"]
     }
   }
 }
