@@ -1,8 +1,9 @@
 {
   "mcpServers": {
     "glossary": {
-      "type": "http",
-      "url": "http://127.0.0.1:8000/mcp"
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "python", "-m", "app.mcp_server"]
     },
     "fetch": {
       "type": "stdio",
